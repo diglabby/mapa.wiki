@@ -55,14 +55,8 @@ Pull Request - гэта запыт на адпраўку змяненняў з �
 `git branch -d <імя галіны>`.
 
 ## Карысныя спасылкі
-* [Як сінхранізаваць форк з галоўным рэпазіторыем](https://github.com/diglabby/doika/issues/375)
 * [Схема працы](https://user-images.githubusercontent.com/9870374/50741147-5d8ceb00-120a-11e9-9b91-d0f6ae130fbb.jpg)
 * [Git: парады пачаткоўцам](https://habr.com/ru/company/playrix/blog/348864/)
 * [Шпаргалка з асноўнымі камандамі в Git](https://agladky.ru/blog/git-cheat-sheet/)
 * [Кароткі даведнік па камандам](https://ru.wikibooks.org/wiki/Git)
 * [Кіраванне галінаваннем і зліццём](http://uleming.github.io/gitbook/3_%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2%D0%B5%D1%82%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC_%D0%B8_%D1%81%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC.html)
-
-
-
-## Карысныя спасылкі
-* Больш дакладна прачытайце як [карыстацца пулрэквэстамі](Праца-з-Pull-Request)
