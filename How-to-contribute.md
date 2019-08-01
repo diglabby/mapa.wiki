@@ -1,6 +1,6 @@
 ## How to deploy project on a stage server.
 
-After you  pull request in 5-10 minutes server makes replica and install on domain mapa-develop.falanster.by
+After you  pull request in 5-10 minutes server makes replica and install on domain mapa-develop.falanster.by / mapa-develop2.falanster.by
 
 ## How to work with partly done features.
 
