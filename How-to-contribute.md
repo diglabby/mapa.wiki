@@ -1,6 +1,6 @@
 ## How to deploy project on a stage server.
 
-After you  pull request in 5-10 minutes server makes replica and install on domain mapa-test.falanster.by
+After you  pull request in 5-10 minutes server makes replica and install on domain mapa-develop.falanster.by
 
 ## How to work with partly done features.
 
@@ -22,7 +22,7 @@ The way is very similar to existed feature.
 
 ## Code standard.
 
-???
+[Here](https://github.com/airbnb/javascript/tree/master/react)
 
 ## How to work with landing
 
