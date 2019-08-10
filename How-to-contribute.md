@@ -26,4 +26,4 @@ The way is very similar to existed feature.
 
 ## How to work with landing
 
-1. A langing page is a separate repo, but it works on main website. Please communicate with core team to discus any questions.
+1. A langing page is a separate repo, but it works on main website. Please communicate with core team to discus any questions. Here is the 
