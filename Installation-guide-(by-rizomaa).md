@@ -1,4 +1,13 @@
+
 ## Local database
+ ### Required tools:
+* git
+* Node.js version 6.x
+* npm version 3.x or Yarn
+
+For checking type`<tool name> --version` (for example, `nodejs --version`) in terminal - version number will be shown if installed: if tool is missed, install it using `sudo <tool name> install`
+
+
 1. Get last changes from repo `sudo git clone https://github.com/diglabby/mapa.git <project-name>` (we should define branch we use for development) `<project-name>` - **name** future **folder** as you wish
 2. Deploy last version OpenfairDB. Download the version and unpack it in `<project-name>` **directory** https://github.com/slowtec/openfairdb/releases/download/v0.5.5/openfairdb_v0.5.5.x86_64-unknown-linux-musl.tar.xz
 3. Seed some content to the DB by getting the file from the archive https://github.com/flosse/openfairdb/files/2511314/openfair.db.zip and unpack it in `<project-name>` **directory**
