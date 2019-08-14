@@ -1,1 +1,1 @@
-1. Resolution max 1366 px
+1. Resolution max 1366 px   _min 1366 ?_
