@@ -1,2 +1,7 @@
-1. Resolution any resolutions should work perfectly.
-2. Test desktop (manadatory) and mobile (recommendation) resolutions.
+1. Resolutions: 
+* 1366x768 px
+*** 1920x1080 px**
+2.Browsers:
+* Chrome
+* Firefox
+* Safari ?
