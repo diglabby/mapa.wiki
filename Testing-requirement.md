@@ -1,0 +1,1 @@
+1. Resolution max 1366 px
