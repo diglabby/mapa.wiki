@@ -1,1 +1,2 @@
-1. Resolution max 1366 px   _May be, min 1366 ?_
+1. Resolution any resolutions should work perfectly.
+2. Test desktop (manadatory) and mobile (recommendation) resolutions.
