@@ -1,12 +1,8 @@
-## How to deploy project on a stage server.
-
-After you  pull request in 5-10 minutes server makes replica and install on domain mapa-develop.falanster.by / mapa-develop2.falanster.by
-
 ## How to work with partly done features.
 
 You need to look through the issue list as well as projects list. Join a card(s) with discussion and self-assign yourself. Dicsuss and implement code. 
 
-1. Please link your pull request (PR) to the issue. There is no pull request without an issue.
+1. Please link your pull request (PR) to the issue and in develop branch. There is no pull request without an issue.
 2. If there is no any card relating to the feature create your own and describe changes you want to add. After you can add you pull request and signal core team for making a merge of you PR.
 3. Use labels for marking current state of the feature issue.
 
